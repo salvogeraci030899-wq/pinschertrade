@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-28T19:00:31+00:00",
+ "generated_at": "2026-11-29T19:00:18+00:00",
  "holdout_start": "2025-11-11",
- "trials_registered": 60,
+ "trials_registered": 61,
  "fdr": 0.1,
  "primary_scenario": "futures_taker",
  "scenarios": {
@@ -48,7 +48,8 @@
   "r_breakout_80_4": "rottura del massimo/minimo delle N candele precedenti, stop 2 ATR, stop che segue a T ATR (n=80, trail=4). Proposta dal ricercatore il 2026-11-15: Estende l'orizzonte a 80 candele, catturando breakout pi\u00f9 lenti e migliorando il rapporto rischio/ritorno.",
   "r_ema_cross_20_150": "media veloce F sopra/sotto la lenta S (long/short), stop 2 ATR, stop che segue a 3 ATR (f=20, s=150). Proposta dal ricercatore il 2026-11-15: Combina media veloce 20 con lenta 150, bilanciando reattivit\u00e0 e filtro di trend consolidati.",
   "r_breakout_80_3": "rottura del massimo/minimo delle N candele precedenti, stop 2 ATR, stop che segue a T ATR (n=80, trail=3). Proposta dal ricercatore il 2026-11-20: Estende l'orizzonte a 80 candele, sfruttando trend pi\u00f9 lunghi e trailing pi\u00f9 aggressivo.",
-  "r_ema_cross_30_200": "media veloce F sopra/sotto la lenta S (long/short), stop 2 ATR, stop che segue a 3 ATR (f=30, s=200). Proposta dal ricercatore il 2026-11-20: Combina media veloce 30 con lenta 200 per captare inversioni di trend a lungo termine."
+  "r_ema_cross_30_200": "media veloce F sopra/sotto la lenta S (long/short), stop 2 ATR, stop che segue a 3 ATR (f=30, s=200). Proposta dal ricercatore il 2026-11-20: Combina media veloce 30 con lenta 200 per captare inversioni di trend a lungo termine.",
+  "r_ema_cross_10_200": "media veloce F sopra/sotto la lenta S (long/short), stop 2 ATR, stop che segue a 3 ATR (f=10, s=200). Proposta dal ricercatore il 2026-11-29: Combina media veloce pi\u00f9 reattiva con lenta 200, per segnali anticipati su trend consolidati."
  },
  "candidates": [],
  "confirmed": [],
@@ -12511,45 +12512,45 @@
     "n": 74,
     "win_rate": 35.1,
     "avg_gross_pct": 1.64,
-    "avg_net_pct": 1.31,
+    "avg_net_pct": 1.309,
     "avg_net_ci": [
-     -3.4784,
-     6.7761
+     -3.4786,
+     6.7742
     ],
-    "p_value": 0.31652701649222886,
+    "p_value": 0.31659072819908946,
     "avg_bars": 10.4,
     "net_per_year_per_coin_pct": 12.0,
     "after_tax_per_year_per_coin_pct": 8.1,
     "by_coin": {
      "ADAUSDT": 1.235,
-     "BNBUSDT": 2.73,
+     "BNBUSDT": 2.728,
      "BTCUSDT": 1.538,
      "DOGEUSDT": -3.068,
      "ETHUSDT": 0.579,
-     "LINKUSDT": 3.347,
-     "SOLUSDT": 6.562,
+     "LINKUSDT": 3.346,
+     "SOLUSDT": 6.561,
      "XRPUSDT": -1.548
     },
-    "excess_avg_pct": 1.164,
+    "excess_avg_pct": 1.165,
     "excess_ci": [
-     -3.6442,
-     6.7009
+     -3.6433,
+     6.7016
     ],
-    "excess_p": 0.33630943701105187,
+    "excess_p": 0.33621544267692616,
     "excess_by_coin": {
-     "ADAUSDT": 0.084,
-     "BNBUSDT": 2.442,
-     "BTCUSDT": 1.463,
-     "DOGEUSDT": -2.962,
-     "ETHUSDT": 0.515,
-     "LINKUSDT": 3.25,
-     "SOLUSDT": 6.121,
-     "XRPUSDT": -0.901
+     "ADAUSDT": 0.087,
+     "BNBUSDT": 2.44,
+     "BTCUSDT": 1.464,
+     "DOGEUSDT": -2.965,
+     "ETHUSDT": 0.516,
+     "LINKUSDT": 3.252,
+     "SOLUSDT": 6.135,
+     "XRPUSDT": -0.906
     },
     "portfolio": {
      "n": 38,
      "skipped": 36,
-     "final_equity": 105.7,
+     "final_equity": 105.69,
      "total_return_pct": 5.7,
      "annual_return_pct": 5.7,
      "max_drawdown_pct": -4.9,
@@ -12669,43 +12670,43 @@
       ],
       [
        1788364800,
-       102.583
+       102.582
       ],
       [
        1789747200,
-       102.059
+       102.058
       ],
       [
        1791475200,
-       102.033
+       102.031
       ],
       [
        1791475200,
-       101.815
+       101.813
       ],
       [
        1793116800,
-       102.93
+       102.928
       ],
       [
        1793203200,
-       102.637
+       102.636
       ],
       [
        1793808000,
-       102.11
+       102.109
       ],
       [
        1795104000,
-       103.697
+       103.695
       ],
       [
        1795449600,
-       103.161
+       103.16
       ],
       [
        1795622400,
-       105.696
+       105.694
       ]
      ]
     },
@@ -21924,6 +21925,415 @@
     }
    },
    "strategy": "r_ema_cross_30_200",
+   "tf": "1d",
+   "family": "ricerca",
+   "block_seconds": 5184000,
+   "significant": false,
+   "candidate": false
+  },
+  "r_ema_cross_10_200:1d": {
+   "n": 130,
+   "win_rate": 33.8,
+   "avg_gross_pct": 1.685,
+   "avg_net_pct": 1.171,
+   "avg_net_ci": [
+    -4.0422,
+    6.9737
+   ],
+   "p_value": 0.34180621946961315,
+   "avg_bars": 23.8,
+   "net_per_year_per_coin_pct": 3.2,
+   "after_tax_per_year_per_coin_pct": 2.1,
+   "by_coin": {
+    "ADAUSDT": 9.947,
+    "BNBUSDT": -5.015,
+    "BTCUSDT": 2.446,
+    "DOGEUSDT": -4.482,
+    "ETHUSDT": 8.584,
+    "LINKUSDT": -1.006,
+    "SOLUSDT": 3.995,
+    "XRPUSDT": -1.532
+   },
+   "excess_avg_pct": 1.729,
+   "excess_ci": [
+    -3.2717,
+    7.0375
+   ],
+   "excess_p": 0.2640800474088081,
+   "excess_by_coin": {
+    "ADAUSDT": 10.549,
+    "BNBUSDT": -4.934,
+    "BTCUSDT": 2.615,
+    "DOGEUSDT": -3.8,
+    "ETHUSDT": 9.19,
+    "LINKUSDT": -0.806,
+    "SOLUSDT": 4.413,
+    "XRPUSDT": -0.229
+   },
+   "halves": [
+    {
+     "n": 28,
+     "excess_avg_pct": 5.502
+    },
+    {
+     "n": 102,
+     "excess_avg_pct": 0.693
+    }
+   ],
+   "stable": true,
+   "portfolio": {
+    "n": 80,
+    "skipped": 50,
+    "final_equity": 108.59,
+    "total_return_pct": 8.6,
+    "annual_return_pct": 1.4,
+    "max_drawdown_pct": -5.0,
+    "years": 6.0,
+    "curve": [
+     [
+      1569427200,
+      100.468
+     ],
+     [
+      1572105600,
+      100.132
+     ],
+     [
+      1574179200,
+      99.595
+     ],
+     [
+      1581955200,
+      101.836
+     ],
+     [
+      1582732800,
+      102.023
+     ],
+     [
+      1584720000,
+      102.827
+     ],
+     [
+      1586275200,
+      102.314
+     ],
+     [
+      1589126400,
+      102.286
+     ],
+     [
+      1589299200,
+      102.027
+     ],
+     [
+      1596902400,
+      103.661
+     ],
+     [
+      1612108800,
+      103.141
+     ],
+     [
+      1612281600,
+      102.62
+     ],
+     [
+      1626969600,
+      102.654
+     ],
+     [
+      1627488000,
+      102.374
+     ],
+     [
+      1631030400,
+      105.218
+     ],
+     [
+      1631030400,
+      105.702
+     ],
+     [
+      1640275200,
+      105.169
+     ],
+     [
+      1643990400,
+      105.449
+     ],
+     [
+      1644336000,
+      105.65
+     ],
+     [
+      1649260800,
+      105.086
+     ],
+     [
+      1649692800,
+      104.519
+     ],
+     [
+      1653926400,
+      107.417
+     ],
+     [
+      1654704000,
+      109.236
+     ],
+     [
+      1667923200,
+      109.039
+     ],
+     [
+      1668009600,
+      108.451
+     ],
+     [
+      1669564800,
+      107.905
+     ],
+     [
+      1670860800,
+      107.341
+     ],
+     [
+      1673539200,
+      107.324
+     ],
+     [
+      1673712000,
+      106.967
+     ],
+     [
+      1676044800,
+      106.38
+     ],
+     [
+      1676304000,
+      106.372
+     ],
+     [
+      1677859200,
+      105.82
+     ],
+     [
+      1678723200,
+      105.544
+     ],
+     [
+      1678723200,
+      105.0
+     ],
+     [
+      1682179200,
+      105.795
+     ],
+     [
+      1682179200,
+      105.996
+     ],
+     [
+      1686412800,
+      106.142
+     ],
+     [
+      1687622400,
+      106.752
+     ],
+     [
+      1687622400,
+      107.359
+     ],
+     [
+      1690214400,
+      106.803
+     ],
+     [
+      1691078400,
+      106.233
+     ],
+     [
+      1692288000,
+      105.666
+     ],
+     [
+      1695139200,
+      105.131
+     ],
+     [
+      1696262400,
+      105.026
+     ],
+     [
+      1696435200,
+      104.885
+     ],
+     [
+      1697040000,
+      104.299
+     ],
+     [
+      1698076800,
+      103.792
+     ],
+     [
+      1699372800,
+      105.074
+     ],
+     [
+      1699632000,
+      109.404
+     ],
+     [
+      1700064000,
+      108.83
+     ],
+     [
+      1703174400,
+      108.276
+     ],
+     [
+      1708099200,
+      107.873
+     ],
+     [
+      1709740800,
+      107.578
+     ],
+     [
+      1717862400,
+      107.537
+     ],
+     [
+      1718294400,
+      107.57
+     ],
+     [
+      1718467200,
+      107.746
+     ],
+     [
+      1721491200,
+      107.468
+     ],
+     [
+      1721664000,
+      107.246
+     ],
+     [
+      1722528000,
+      106.695
+     ],
+     [
+      1722787200,
+      106.461
+     ],
+     [
+      1727452800,
+      106.293
+     ],
+     [
+      1727539200,
+      106.485
+     ],
+     [
+      1727884800,
+      106.326
+     ],
+     [
+      1730649600,
+      106.709
+     ],
+     [
+      1731254400,
+      106.168
+     ],
+     [
+      1732464000,
+      108.699
+     ],
+     [
+      1733846400,
+      109.298
+     ],
+     [
+      1739116800,
+      108.742
+     ],
+     [
+      1740758400,
+      108.216
+     ],
+     [
+      1741017600,
+      107.976
+     ],
+     [
+      1741104000,
+      107.429
+     ],
+     [
+      1743696000,
+      106.859
+     ],
+     [
+      1743868800,
+      107.987
+     ],
+     [
+      1745424000,
+      107.441
+     ],
+     [
+      1747670400,
+      106.881
+     ],
+     [
+      1749225600,
+      106.65
+     ],
+     [
+      1752249600,
+      106.535
+     ],
+     [
+      1752249600,
+      106.631
+     ],
+     [
+      1753372800,
+      106.8
+     ],
+     [
+      1754236800,
+      108.591
+     ]
+    ]
+   },
+   "funding_real_share_pct": 0.0,
+   "other_scenarios": {
+    "futures_maker": {
+     "n": 130,
+     "avg_net_pct": 1.351,
+     "avg_net_ci": [
+      -3.8622,
+      7.1537
+     ],
+     "net_per_year_per_coin_pct": 3.7
+    },
+    "spot": {
+     "n": 70,
+     "avg_net_pct": 5.148,
+     "avg_net_ci": [
+      -3.2723,
+      13.0773
+     ],
+     "net_per_year_per_coin_pct": 7.8
+    }
+   },
+   "strategy": "r_ema_cross_10_200",
    "tf": "1d",
    "family": "ricerca",
    "block_seconds": 5184000,

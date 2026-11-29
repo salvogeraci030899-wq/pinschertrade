@@ -1,6 +1,6 @@
 # Laboratorio strategie
 
-Generato il 2026-11-28T19:00:31+00:00 · 60 prove in questa esecuzione, 60 registrate in tutto.
+Generato il 2026-11-29T19:00:18+00:00 · 61 prove in questa esecuzione, 61 registrate in tutto.
 
 - **Ricerca** solo sullo storico prima del 2025-11-11; da lì in poi è **sigillato** per la prova finale.
 - **Costi** (scenario principale: futures, ordini a mercato): 0.11% per lato più funding. "Netto" = dopo questi costi, tasse escluse.
@@ -27,6 +27,7 @@ Generato il 2026-11-28T19:00:31+00:00 · 60 prove in questa esecuzione, 60 regis
 | donchian20_regime | trend | 312 | 36.9% | 18.6 candele | +2.249% | +5.1% / -6.0% | +2.406% | [-1.32%, +6.49%] | 0.1185 | +8.13% / +0.36% | +0.56% / +2.76% / +3.91% / +6.09% / +4.02% / -2.30% / +6.03% / -0.19% | no |
 | donchian20 | trend | 403 | 36.0% | 19.5 candele | +1.786% | +5.6% / -5.3% | +2.118% | [-0.91%, +5.36%] | 0.0969 | +6.13% / +0.59% | +0.61% / +2.05% / +3.35% / +7.85% / +3.61% / -1.30% / +1.35% / -1.43% | no |
 | donchian55 | trend | 232 | 36.2% | 19.4 candele | +1.965% | +4.5% / -4.1% | +2.013% | [-1.84%, +6.65%] | 0.1829 | +7.98% / -0.21% | +1.48% / +3.61% / +4.55% / +8.32% / +0.34% / -1.57% / +2.96% / -4.40% | no |
+| r_ema_cross_10_200 | ricerca | 130 | 33.8% | 23.8 candele | +1.171% | +1.4% / -5.0% | +1.729% | [-3.27%, +7.04%] | 0.2641 | +5.50% / +0.69% | +2.62% / +9.19% / +4.41% / -0.23% / -3.80% / -4.93% / +10.55% / -0.81% | no |
 | big_candle | volatilità | 523 | 52.0% | 3.7 candele | +1.609% | +6.6% / -5.5% | +1.542% | [+0.31%, +2.72%] | 0.0055 | +3.45% / +0.68% | +1.05% / +2.00% / +3.19% / +3.14% / -0.70% / +1.63% / +1.22% / +0.36% | no |
 | donchian20_oi | funding | 250 | 37.2% | 16.7 candele | +2.012% | +1.6% / -6.7% | +1.127% | [-2.27%, +4.54%] | 0.2596 | +0.45% / +1.45% | +0.87% / +2.60% / +2.24% / +2.66% / +0.99% / -1.09% / +1.25% / +0.14% | no |
 | crowd_fade | funding | 385 | 48.6% | 6.8 candele | +0.790% | +1.2% / -4.0% | +1.061% | [-0.31%, +2.44%] | 0.0664 | +2.15% / +0.55% | -0.08% / +0.79% / +0.66% / +4.33% / +1.21% / +0.66% / +2.06% / -1.05% | no |
@@ -92,7 +93,7 @@ Generato il 2026-11-28T19:00:31+00:00 · 60 prove in questa esecuzione, 60 regis
 
 | Prova | Aperta il | Trade | Netto medio | Oltre il mercato | IC 95% | p | Esito |
 |---|---|---|---|---|---|---|---|
-| big_candle_trail:1d | 2026-11-11 | 74 | +1.310% | +1.164% | [-3.64%, +6.70%] | 0.3363 | non confermata |
+| big_candle_trail:1d | 2026-11-11 | 74 | +1.309% | +1.165% | [-3.64%, +6.70%] | 0.3362 | non confermata |
 
 ### Le strategie
 
@@ -122,3 +123,4 @@ Generato il 2026-11-28T19:00:31+00:00 · 60 prove in questa esecuzione, 60 regis
 - **r_ema_cross_20_150** (ricerca): media veloce F sopra/sotto la lenta S (long/short), stop 2 ATR, stop che segue a 3 ATR (f=20, s=150). Proposta dal ricercatore il 2026-11-15: Combina media veloce 20 con lenta 150, bilanciando reattività e filtro di trend consolidati.
 - **r_breakout_80_3** (ricerca): rottura del massimo/minimo delle N candele precedenti, stop 2 ATR, stop che segue a T ATR (n=80, trail=3). Proposta dal ricercatore il 2026-11-20: Estende l'orizzonte a 80 candele, sfruttando trend più lunghi e trailing più aggressivo.
 - **r_ema_cross_30_200** (ricerca): media veloce F sopra/sotto la lenta S (long/short), stop 2 ATR, stop che segue a 3 ATR (f=30, s=200). Proposta dal ricercatore il 2026-11-20: Combina media veloce 30 con lenta 200 per captare inversioni di trend a lungo termine.
+- **r_ema_cross_10_200** (ricerca): media veloce F sopra/sotto la lenta S (long/short), stop 2 ATR, stop che segue a 3 ATR (f=10, s=200). Proposta dal ricercatore il 2026-11-29: Combina media veloce più reattiva con lenta 200, per segnali anticipati su trend consolidati.
