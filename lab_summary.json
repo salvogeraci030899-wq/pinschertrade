@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:00:53+00:00",
+ "generated_at": "2026-12-03T19:01:50+00:00",
  "holdout_start": "2025-11-11",
  "trials_registered": 61,
  "fdr": 0.1,
@@ -12531,21 +12531,21 @@
      "SOLUSDT": 6.561,
      "XRPUSDT": -1.548
     },
-    "excess_avg_pct": 1.17,
+    "excess_avg_pct": 1.159,
     "excess_ci": [
-     -3.6259,
-     6.6975
+     -3.6325,
+     6.6813
     ],
-    "excess_p": 0.3354635496940672,
+    "excess_p": 0.3368650695201896,
     "excess_by_coin": {
-     "ADAUSDT": 0.114,
-     "BNBUSDT": 2.452,
-     "BTCUSDT": 1.464,
-     "DOGEUSDT": -2.968,
-     "ETHUSDT": 0.517,
-     "LINKUSDT": 3.244,
-     "SOLUSDT": 6.141,
-     "XRPUSDT": -0.903
+     "ADAUSDT": 0.082,
+     "BNBUSDT": 2.412,
+     "BTCUSDT": 1.45,
+     "DOGEUSDT": -2.964,
+     "ETHUSDT": 0.514,
+     "LINKUSDT": 3.238,
+     "SOLUSDT": 6.101,
+     "XRPUSDT": -0.862
     },
     "portfolio": {
      "n": 38,
