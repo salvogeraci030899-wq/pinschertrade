@@ -1,8 +1,15 @@
 {
- "checked_at": "2026-12-03T09:02:48+00:00",
- "titles": 10,
- "status": "normale",
+ "checked_at": "2026-12-03T10:02:43+00:00",
+ "titles": 12,
+ "status": "pausa",
  "history": [
+  {
+   "at": "2026-12-03T10:02:43+00:00",
+   "hours": 4,
+   "reason": "avviso quantistico USA causa panico e forte ribasso",
+   "headline": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+   "source": "CoinDesk"
+  },
   {
    "at": "2026-11-25T23:02:46+00:00",
    "hours": 6,
@@ -73,5 +80,9 @@
    "headline": "North Korea's Binance hack faces U.S. crackdown as DOJ targets $1.2 billion in stolen crypto",
    "source": "CoinDesk"
   }
- ]
+ ],
+ "pause_until": "2026-12-03T14:02:43+00:00",
+ "reason": "avviso quantistico USA causa panico e forte ribasso",
+ "headline": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+ "source": "CoinDesk"
 }
