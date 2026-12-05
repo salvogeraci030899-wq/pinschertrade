@@ -1,7 +1,10 @@
 """Guardiano Hyperliquid: decisioni pure e un giro completo con un conto finto (nessuna rete)."""
+import os
+import sys
 from datetime import datetime, timezone
 
-import hl_guard as g
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+import hl_guard as g  # noqa: E402
 
 NOW = datetime(2026, 11, 27, 16, 0, tzinfo=timezone.utc)
 NOW_MS = int(NOW.timestamp() * 1000)

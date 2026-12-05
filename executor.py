@@ -255,7 +255,8 @@ def run(cfg, ledger, client=None, mode="simulata", state_path=STATE_PATH, now=No
         """Avviso su Telegram e riga nel registro degli eventi (con la modalità: simulata, demo o reale)."""
         events.record("ordini", "esecutore", f"Esecutore ({mode}): {text}", at=now, mode=mode)
         if notify:
-            notify(f"{'🤖' if mode != 'simulata' else '🧪'} ESECUTORE ({mode.upper()})\n{text}")
+            # niente "_" (big_candle:1d…): Telegram lo leggerebbe come inizio del corsivo e rifiuterebbe il messaggio
+            notify(f"{'🤖' if mode != 'simulata' else '🧪'} ESECUTORE ({mode.upper()})\n{text.replace('_', ' ')}")
 
     def log(kind, **data):
         state["events"].append({"at": now.isoformat(timespec="seconds"), "kind": kind, **data})
