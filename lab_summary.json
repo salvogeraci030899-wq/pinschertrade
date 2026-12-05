@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:58:49+00:00",
+ "generated_at": "2026-12-05T19:00:45+00:00",
  "holdout_start": "2025-11-11",
  "trials_registered": 61,
  "fdr": 0.1,
@@ -12509,50 +12509,50 @@
    "significant": false,
    "candidate": false,
    "holdout": {
-    "n": 75,
-    "win_rate": 36.0,
-    "avg_gross_pct": 1.704,
-    "avg_net_pct": 1.375,
+    "n": 76,
+    "win_rate": 36.8,
+    "avg_gross_pct": 2.047,
+    "avg_net_pct": 1.719,
     "avg_net_ci": [
-     -3.1269,
-     7.0389
+     -2.8941,
+     7.3918
     ],
-    "p_value": 0.3057065278549306,
-    "avg_bars": 10.3,
-    "net_per_year_per_coin_pct": 12.4,
-    "after_tax_per_year_per_coin_pct": 8.3,
+    "p_value": 0.2634619588642767,
+    "avg_bars": 10.2,
+    "net_per_year_per_coin_pct": 15.7,
+    "after_tax_per_year_per_coin_pct": 10.5,
     "by_coin": {
      "ADAUSDT": 1.235,
      "BNBUSDT": 2.726,
-     "BTCUSDT": 1.93,
+     "BTCUSDT": 3.283,
      "DOGEUSDT": -3.068,
      "ETHUSDT": 0.58,
      "LINKUSDT": 3.346,
      "SOLUSDT": 6.561,
-     "XRPUSDT": -1.548
+     "XRPUSDT": -0.119
     },
-    "excess_avg_pct": 1.218,
+    "excess_avg_pct": 1.52,
     "excess_ci": [
-     -3.1712,
-     6.912
+     -3.0085,
+     7.2229
     ],
-    "excess_p": 0.32682698619357337,
+    "excess_p": 0.2881866764964775,
     "excess_by_coin": {
-     "ADAUSDT": 0.039,
-     "BNBUSDT": 2.381,
-     "BTCUSDT": 1.827,
-     "DOGEUSDT": -2.96,
-     "ETHUSDT": 0.51,
-     "LINKUSDT": 3.223,
-     "SOLUSDT": 6.063,
-     "XRPUSDT": -0.778
+     "ADAUSDT": -0.115,
+     "BNBUSDT": 2.276,
+     "BTCUSDT": 3.134,
+     "DOGEUSDT": -2.935,
+     "ETHUSDT": 0.491,
+     "LINKUSDT": 3.175,
+     "SOLUSDT": 5.953,
+     "XRPUSDT": 0.624
     },
     "portfolio": {
-     "n": 39,
+     "n": 40,
      "skipped": 36,
-     "final_equity": 106.02,
-     "total_return_pct": 6.0,
-     "annual_return_pct": 5.8,
+     "final_equity": 107.42,
+     "total_return_pct": 7.4,
+     "annual_return_pct": 7.1,
      "max_drawdown_pct": -4.9,
      "years": 1.0,
      "curve": [
@@ -12709,8 +12709,12 @@
        105.694
       ],
       [
-       1796400000,
-       106.021
+       1796486400,
+       106.872
+      ],
+      [
+       1796486400,
+       107.425
       ]
      ]
     },
