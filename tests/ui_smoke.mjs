@@ -377,10 +377,10 @@ try {
         const where = `${dev.n}, ${tag}`;
         const step = async (name, fn) => { try { if (!(await fn())) problems.push(`${where}: ${name}`); } catch (e) { problems.push(`${where}: ${name} (${e.message.split('\n')[0]})`); } };
         if (mode === 'sim') {
-            // la pagina Posizioni ha sempre le stesse schede (Aperte, Ordini, Bot su carta), anche con Reale spento
+            // la pagina Posizioni ha sempre le stesse schede (Aperte, Ordini, Carta, Phantom), anche con Reale spento
             await page.evaluate(() => window.switchTab('trade'));
             await page.waitForTimeout(500);
-            await step('posizioni: anche con Reale spento ci sono le schede Aperte, Ordini e Bot su carta', async () => page.evaluate(() => getComputedStyle(document.querySelector('#page-trade .pos-views')).display !== 'none'));
+            await step('posizioni: anche con Reale spento ci sono le schede Aperte, Ordini, Carta e Phantom', async () => page.evaluate(() => getComputedStyle(document.querySelector('#page-trade .pos-views')).display !== 'none'));
             // assistente generale, dall'icona in Home
             await page.evaluate(() => window.switchTab('home'));
             await page.waitForTimeout(400);
