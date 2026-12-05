@@ -789,6 +789,15 @@ def test_la_carta_esegue_solo_le_migliori():
     assert opened(0, None, set()) == sorted([cand, near, obs])                   # senza filtro (vecchio comportamento): tutte
 
 
+def test_avvisi_senza_trattino_basso():
+    # il nome della strategia (big_candle_trail:1d) non deve arrivare a Telegram con "_": rompe il Markdown
+    with tempfile.TemporaryDirectory() as d:
+        path, notes = os.path.join(d, "live.json"), []
+        cfg, ledger = setup([trade()], cfg_extra={"risk": {"dry_run_equity": 10_000}})
+        go(cfg, ledger, path, notes=notes)
+        assert notes and all("_" not in n for n in notes) and any("big candle trail" in n for n in notes)
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for t in tests:
