@@ -1,6 +1,6 @@
 # Laboratorio strategie
 
-Generato il 2026-12-05T19:00:45+00:00 · 61 prove in questa esecuzione, 61 registrate in tutto.
+Generato il 2026-12-06T19:01:23+00:00 · 62 prove in questa esecuzione, 62 registrate in tutto.
 
 - **Ricerca** solo sullo storico prima del 2025-11-11; da lì in poi è **sigillato** per la prova finale.
 - **Costi** (scenario principale: futures, ordini a mercato): 0.11% per lato più funding. "Netto" = dopo questi costi, tasse escluse.
@@ -37,6 +37,7 @@ Generato il 2026-12-05T19:00:45+00:00 · 61 prove in questa esecuzione, 61 regis
 | relstrength30 | forza relativa | 519 | 47.6% | 6.7 candele | +0.267% | +1.1% / -3.0% | +0.283% | [-0.49%, +1.06%] | 0.2400 | +0.31% / +0.26% | +0.00% / -0.51% / +1.33% / — / — / — / — / — | no |
 | tsmom30_long | momentum | 843 | 48.2% | 6.7 candele | +1.285% | +2.9% / -5.0% | +0.270% | [-1.05%, +1.65%] | 0.3516 | +1.75% / -0.23% | +0.24% / +0.95% / +0.04% / +0.35% / -0.04% / -0.59% / +0.04% / +0.52% | no |
 | r_ema_cross_30_200 | ricerca | 91 | 31.9% | 20.8 candele | -0.437% | +1.0% / -6.5% | +0.249% | [-5.49%, +6.42%] | 0.4683 | -7.51% / +2.58% | -5.58% / +0.54% / -0.52% / +0.73% / -9.74% / +1.51% / +10.10% / +10.57% | no |
+| r_momentum_90_10 | ricerca | 1427 | 44.8% | 9.2 candele | +0.083% | +0.3% / -12.0% | -0.099% | [-1.20%, +0.96%] | 0.5709 | +0.36% / -0.29% | -0.22% / -0.08% / +0.76% / -1.22% / +1.11% / -0.28% / +0.11% / -0.21% | no |
 | tsmom90 | momentum | 1970 | 46.1% | 6.7 candele | -0.001% | -0.1% / -9.9% | -0.136% | [-0.90%, +0.64%] | 0.6360 | +0.13% / -0.25% | +0.00% / -0.09% / -0.08% / -0.80% / +0.69% / -0.70% / -0.20% / +0.29% | no |
 | relstrength90 | forza relativa | 480 | 46.7% | 6.6 candele | -0.207% | -1.1% / -6.2% | -0.213% | [-0.93%, +0.51%] | 0.7181 | -0.21% / -0.22% | -0.44% / -0.70% / +0.54% / — / — / — / — / — | no |
 | relstrength30_long | forza relativa | 275 | 47.3% | 6.7 candele | +0.980% | +1.4% / -5.1% | -0.241% | [-1.55%, +1.13%] | 0.6349 | -1.12% / +0.57% | -1.04% / -0.73% / +1.33% / — / — / — / — / — | no |
@@ -93,7 +94,7 @@ Generato il 2026-12-05T19:00:45+00:00 · 61 prove in questa esecuzione, 61 regis
 
 | Prova | Aperta il | Trade | Netto medio | Oltre il mercato | IC 95% | p | Esito |
 |---|---|---|---|---|---|---|---|
-| big_candle_trail:1d | 2026-11-11 | 76 | +1.719% | +1.520% | [-3.01%, +7.22%] | 0.2882 | non confermata |
+| big_candle_trail:1d | 2026-11-11 | 82 | +0.494% | +0.315% | [-3.87%, +5.73%] | 0.4513 | non confermata |
 
 ### Le strategie
 
@@ -124,3 +125,4 @@ Generato il 2026-12-05T19:00:45+00:00 · 61 prove in questa esecuzione, 61 regis
 - **r_breakout_80_3** (ricerca): rottura del massimo/minimo delle N candele precedenti, stop 2 ATR, stop che segue a T ATR (n=80, trail=3). Proposta dal ricercatore il 2026-11-20: Estende l'orizzonte a 80 candele, sfruttando trend più lunghi e trailing più aggressivo.
 - **r_ema_cross_30_200** (ricerca): media veloce F sopra/sotto la lenta S (long/short), stop 2 ATR, stop che segue a 3 ATR (f=30, s=200). Proposta dal ricercatore il 2026-11-20: Combina media veloce 30 con lenta 200 per captare inversioni di trend a lungo termine.
 - **r_ema_cross_10_200** (ricerca): media veloce F sopra/sotto la lenta S (long/short), stop 2 ATR, stop che segue a 3 ATR (f=10, s=200). Proposta dal ricercatore il 2026-11-29: Combina media veloce più reattiva con lenta 200, per segnali anticipati su trend consolidati.
+- **r_momentum_90_10** (ricerca): direzione del rendimento delle ultime P candele, tenuta H candele, stop 3 ATR (p=90, hold=10). Proposta dal ricercatore il 2026-12-06: Testa momentum su 90 candele con holding più esteso, sfruttando la forza di trend già confermati.

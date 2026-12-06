@@ -55,6 +55,17 @@
    "why": "Combina media veloce più reattiva con lenta 200, per segnali anticipati su trend consolidati.",
    "declared_at": "2026-11-29T18:41:50+00:00",
    "week": "2026-W48"
+  },
+  {
+   "name": "r_momentum_90_10",
+   "template": "momentum",
+   "params": {
+    "p": 90,
+    "hold": 10
+   },
+   "why": "Testa momentum su 90 candele con holding più esteso, sfruttando la forza di trend già confermati.",
+   "declared_at": "2026-12-06T18:41:41+00:00",
+   "week": "2026-W49"
   }
  ]
 }
