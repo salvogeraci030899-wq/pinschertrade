@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:01:23+00:00",
+ "generated_at": "2026-12-07T18:59:00+00:00",
  "holdout_start": "2025-11-11",
  "trials_registered": 62,
  "fdr": 0.1,
@@ -12510,50 +12510,50 @@
    "significant": false,
    "candidate": false,
    "holdout": {
-    "n": 82,
-    "win_rate": 34.1,
-    "avg_gross_pct": 0.815,
-    "avg_net_pct": 0.494,
+    "n": 83,
+    "win_rate": 34.9,
+    "avg_gross_pct": 0.72,
+    "avg_net_pct": 0.399,
     "avg_net_ci": [
-     -3.769,
-     5.7369
+     -3.8124,
+     5.7299
     ],
-    "p_value": 0.4236450399983724,
-    "avg_bars": 9.6,
-    "net_per_year_per_coin_pct": 4.9,
-    "after_tax_per_year_per_coin_pct": 3.2,
+    "p_value": 0.437937636420029,
+    "avg_bars": 9.5,
+    "net_per_year_per_coin_pct": 4.0,
+    "after_tax_per_year_per_coin_pct": 2.7,
     "by_coin": {
-     "ADAUSDT": -0.317,
-     "BNBUSDT": 1.396,
-     "BTCUSDT": 2.651,
-     "DOGEUSDT": -4.299,
-     "ETHUSDT": -0.24,
-     "LINKUSDT": 1.712,
-     "SOLUSDT": 4.257,
-     "XRPUSDT": -1.064
+     "ADAUSDT": -0.436,
+     "BNBUSDT": 1.395,
+     "BTCUSDT": 2.467,
+     "DOGEUSDT": -3.847,
+     "ETHUSDT": -0.394,
+     "LINKUSDT": 1.87,
+     "SOLUSDT": 4.111,
+     "XRPUSDT": -1.337
     },
-    "excess_avg_pct": 0.315,
+    "excess_avg_pct": 0.211,
     "excess_ci": [
-     -3.8695,
-     5.7257
+     -3.9106,
+     5.6775
     ],
-    "excess_p": 0.4513158087093093,
+    "excess_p": 0.4672637014805952,
     "excess_by_coin": {
-     "ADAUSDT": -1.43,
-     "BNBUSDT": 1.033,
-     "BTCUSDT": 2.507,
-     "DOGEUSDT": -4.221,
-     "ETHUSDT": -0.322,
-     "LINKUSDT": 1.571,
-     "SOLUSDT": 3.785,
-     "XRPUSDT": -0.42
+     "ADAUSDT": -1.575,
+     "BNBUSDT": 1.028,
+     "BTCUSDT": 2.315,
+     "DOGEUSDT": -3.754,
+     "ETHUSDT": -0.484,
+     "LINKUSDT": 1.71,
+     "SOLUSDT": 3.615,
+     "XRPUSDT": -0.738
     },
     "portfolio": {
-     "n": 40,
+     "n": 41,
      "skipped": 42,
-     "final_equity": 106.61,
-     "total_return_pct": 6.6,
-     "annual_return_pct": 6.3,
+     "final_equity": 106.4,
+     "total_return_pct": 6.4,
+     "annual_return_pct": 6.1,
      "max_drawdown_pct": -4.9,
      "years": 1.0,
      "curve": [
@@ -12710,12 +12710,16 @@
        105.694
       ],
       [
-       1796572800,
-       106.474
+       1796659200,
+       106.359
       ],
       [
-       1796572800,
-       106.612
+       1796659200,
+       106.376
+      ],
+      [
+       1796659200,
+       106.401
       ]
      ]
     },
