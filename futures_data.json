@@ -1,20 +1,20 @@
 {
- "updated_at": "2026-12-07T09:02:37+00:00",
+ "updated_at": "2026-12-07T10:02:37+00:00",
  "product_type": "USDT-FUTURES",
  "symbols": {
   "BTCUSDT": {
    "symbol": "BTCUSDT",
-   "last": 48536.7,
-   "mark": 48532.7,
-   "index": 48558.75956521739,
-   "premium_pct": -0.0537,
+   "last": 47954.3,
+   "mark": 47959.4,
+   "index": 47991.71260869565,
+   "premium_pct": -0.0673,
    "funding_rate_pct": -0.0111,
    "funding_interval_h": 8.0,
    "next_funding_ts": 1796659200,
-   "open_interest": 36809.59140000046,
-   "open_interest_usd": 1786468857.0,
-   "long_accounts_pct": 73.83,
-   "long_positions_pct": 50.29,
+   "open_interest": 36956.34130000048,
+   "open_interest_usd": 1772403955.0,
+   "long_accounts_pct": 74.03,
+   "long_positions_pct": 50.49,
    "maker_fee_pct": 0.02,
    "taker_fee_pct": 0.06,
    "max_leverage": 150.0,
@@ -80,22 +80,22 @@
      "mmr_pct": 60.0
     }
    ],
-   "t": 1796634157,
-   "open_interest_change_24h_pct": 2.24
+   "t": 1796637757,
+   "open_interest_change_24h_pct": 2.1
   },
   "ETHUSDT": {
    "symbol": "ETHUSDT",
-   "last": 1505.91,
-   "mark": 1506.11,
-   "index": 1506.4102173913043,
-   "premium_pct": -0.0199,
-   "funding_rate_pct": -0.0071,
+   "last": 1497.52,
+   "mark": 1497.52,
+   "index": 1498.3632608695652,
+   "premium_pct": -0.0563,
+   "funding_rate_pct": -0.0062,
    "funding_interval_h": 8.0,
    "next_funding_ts": 1796659200,
-   "open_interest": 729686.0300000035,
-   "open_interest_usd": 1098987427.0,
-   "long_accounts_pct": 79.65,
-   "long_positions_pct": 51.49,
+   "open_interest": 731325.8800000036,
+   "open_interest_usd": 1095175132.0,
+   "long_accounts_pct": 79.7,
+   "long_positions_pct": 51.52,
    "maker_fee_pct": 0.02,
    "taker_fee_pct": 0.06,
    "max_leverage": 150.0,
@@ -176,22 +176,22 @@
      "mmr_pct": 60.0
     }
    ],
-   "t": 1796634157,
-   "open_interest_change_24h_pct": 1.5
+   "t": 1796637757,
+   "open_interest_change_24h_pct": 1.66
   },
   "SOLUSDT": {
    "symbol": "SOLUSDT",
-   "last": 62.607,
-   "mark": 62.622,
-   "index": 62.662608695652175,
-   "premium_pct": -0.0648,
-   "funding_rate_pct": -0.0092,
+   "last": 62.482,
+   "mark": 62.486,
+   "index": 62.530869565217394,
+   "premium_pct": -0.0718,
+   "funding_rate_pct": -0.0095,
    "funding_interval_h": 8.0,
    "next_funding_ts": 1796659200,
-   "open_interest": 4059886.200000033,
-   "open_interest_usd": 254238194.0,
-   "long_accounts_pct": 88.02,
-   "long_positions_pct": 50.53,
+   "open_interest": 4073441.4000000334,
+   "open_interest_usd": 254533059.0,
+   "long_accounts_pct": 88.12,
+   "long_positions_pct": 50.52,
    "maker_fee_pct": 0.02,
    "taker_fee_pct": 0.06,
    "max_leverage": 100.0,
@@ -247,8 +247,8 @@
      "mmr_pct": 60.0
     }
    ],
-   "t": 1796634157,
-   "open_interest_change_24h_pct": 0.94
+   "t": 1796637757,
+   "open_interest_change_24h_pct": 1.07
   }
  }
 }
