@@ -1,6 +1,6 @@
 # Laboratorio strategie
 
-Generato il 2026-12-08T19:02:24+00:00 · 62 prove in questa esecuzione, 62 registrate in tutto.
+Generato il 2026-12-09T19:01:59+00:00 · 62 prove in questa esecuzione, 62 registrate in tutto.
 
 - **Ricerca** solo sullo storico prima del 2025-11-11; da lì in poi è **sigillato** per la prova finale.
 - **Costi** (scenario principale: futures, ordini a mercato): 0.11% per lato più funding. "Netto" = dopo questi costi, tasse escluse.
@@ -94,7 +94,7 @@ Generato il 2026-12-08T19:02:24+00:00 · 62 prove in questa esecuzione, 62 regis
 
 | Prova | Aperta il | Trade | Netto medio | Oltre il mercato | IC 95% | p | Esito |
 |---|---|---|---|---|---|---|---|
-| big_candle_trail:1d | 2026-11-11 | 83 | +0.466% | +0.263% | [-3.85%, +5.68%] | 0.4589 | non confermata |
+| big_candle_trail:1d | 2026-11-11 | 83 | +0.275% | +0.081% | [-4.15%, +5.59%] | 0.4877 | non confermata |
 
 ### Le strategie
 
