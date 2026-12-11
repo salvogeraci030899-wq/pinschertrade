@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-11T16:32:43+00:00",
+ "checked_at": "2026-12-11T17:32:36+00:00",
  "titles": 10,
- "status": "pausa",
+ "status": "normale",
  "history": [
   {
    "at": "2026-12-11T11:32:35+00:00",
@@ -87,9 +87,5 @@
    "headline": "North Korea's Binance hack faces U.S. crackdown as DOJ targets $1.2 billion in stolen crypto",
    "source": "CoinDesk"
   }
- ],
- "pause_until": "2026-12-11T17:32:35+00:00",
- "reason": "vulnerabilità taproot, rischio furto fondi immediato",
- "headline": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
- "source": "Decrypt"
+ ]
 }
