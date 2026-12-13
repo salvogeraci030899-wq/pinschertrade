@@ -66,6 +66,28 @@
    "why": "Testa momentum su 90 candele con holding più esteso, sfruttando la forza di trend già confermati.",
    "declared_at": "2026-12-06T18:41:41+00:00",
    "week": "2026-W49"
+  },
+  {
+   "name": "r_breakout_15_3",
+   "template": "breakout",
+   "params": {
+    "n": 15,
+    "trail": 3
+   },
+   "why": "Estende l'orizzonte di breakout a 15 giorni, aumentando la frequenza senza sacrificare la qualità.",
+   "declared_at": "2026-12-13T18:41:45+00:00",
+   "week": "2026-W50"
+  },
+  {
+   "name": "r_ema_cross_20_200",
+   "template": "ema_cross",
+   "params": {
+    "f": 20,
+    "s": 200
+   },
+   "why": "Combina media veloce 20 con lenta 200, nuova coppia non testata, potenziale miglioramento trend a lungo termine.",
+   "declared_at": "2026-12-13T18:41:45+00:00",
+   "week": "2026-W50"
   }
  ]
 }

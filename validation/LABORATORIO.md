@@ -1,6 +1,6 @@
 # Laboratorio strategie
 
-Generato il 2026-12-12T19:00:37+00:00 · 62 prove in questa esecuzione, 62 registrate in tutto.
+Generato il 2026-12-13T18:57:49+00:00 · 64 prove in questa esecuzione, 64 registrate in tutto.
 
 - **Ricerca** solo sullo storico prima del 2025-11-11; da lì in poi è **sigillato** per la prova finale.
 - **Costi** (scenario principale: futures, ordini a mercato): 0.11% per lato più funding. "Netto" = dopo questi costi, tasse escluse.
@@ -24,6 +24,7 @@ Generato il 2026-12-12T19:00:37+00:00 · 62 prove in questa esecuzione, 62 regis
 | app_breakout_trail | trend | 114 | 38.6% | 27.2 candele | +1.019% | +0.8% / -5.1% | +3.102% | [-4.04%, +11.46%] | 0.2274 | +8.91% / +1.30% | +1.30% / +7.05% / +10.46% / +1.05% / -0.08% / +0.61% / -0.47% / +9.66% | no |
 | donchian20_long | trend | 244 | 40.6% | 15.2 candele | +5.339% | +6.6% / -4.3% | +3.096% | [-1.08%, +7.19%] | 0.0732 | +6.41% / +1.84% | -0.41% / +4.35% / +2.30% / +11.52% / +4.74% / -0.80% / +2.95% / -0.39% | no |
 | r_breakout_80_3 | ricerca | 178 | 39.3% | 17.5 candele | +3.274% | +3.2% / -5.3% | +3.015% | [-1.95%, +8.02%] | 0.1332 | +6.85% / +1.30% | +0.91% / +5.79% / +10.40% / +9.39% / -1.30% / -2.47% / +4.39% / -2.00% | no |
+| r_breakout_15_3 | ricerca | 429 | 37.8% | 20.4 candele | +2.459% | +5.7% / -5.7% | +2.858% | [-0.09%, +5.91%] | 0.0339 | +6.60% / +1.42% | +0.25% / +3.50% / +7.37% / +7.21% / +3.98% / +0.30% / +0.83% / -0.67% | no |
 | donchian20_regime | trend | 312 | 36.9% | 18.6 candele | +2.249% | +5.1% / -6.0% | +2.406% | [-1.32%, +6.49%] | 0.1185 | +8.13% / +0.36% | +0.56% / +2.76% / +3.91% / +6.09% / +4.02% / -2.30% / +6.03% / -0.19% | no |
 | donchian20 | trend | 403 | 36.0% | 19.5 candele | +1.786% | +5.6% / -5.3% | +2.118% | [-0.91%, +5.36%] | 0.0969 | +6.13% / +0.59% | +0.61% / +2.05% / +3.35% / +7.85% / +3.61% / -1.30% / +1.35% / -1.43% | no |
 | donchian55 | trend | 232 | 36.2% | 19.4 candele | +1.965% | +4.5% / -4.1% | +2.013% | [-1.84%, +6.65%] | 0.1829 | +7.98% / -0.21% | +1.48% / +3.61% / +4.55% / +8.32% / +0.34% / -1.57% / +2.96% / -4.40% | no |
@@ -41,6 +42,7 @@ Generato il 2026-12-12T19:00:37+00:00 · 62 prove in questa esecuzione, 62 regis
 | tsmom90 | momentum | 1970 | 46.1% | 6.7 candele | -0.001% | -0.1% / -9.9% | -0.136% | [-0.90%, +0.64%] | 0.6360 | +0.13% / -0.25% | +0.00% / -0.09% / -0.08% / -0.80% / +0.69% / -0.70% / -0.20% / +0.29% | no |
 | relstrength90 | forza relativa | 480 | 46.7% | 6.6 candele | -0.207% | -1.1% / -6.2% | -0.213% | [-0.93%, +0.51%] | 0.7181 | -0.21% / -0.22% | -0.44% / -0.70% / +0.54% / — / — / — / — / — | no |
 | relstrength30_long | forza relativa | 275 | 47.3% | 6.7 candele | +0.980% | +1.4% / -5.1% | -0.241% | [-1.55%, +1.13%] | 0.6349 | -1.12% / +0.57% | -1.04% / -0.73% / +1.33% / — / — / — / — / — | no |
+| r_ema_cross_20_200 | ricerca | 102 | 30.4% | 21.4 candele | -1.281% | +0.6% / -4.5% | -0.407% | [-4.86%, +4.03%] | 0.5676 | -3.51% / +0.55% | -6.36% / +6.43% / +2.22% / -2.48% / -13.54% / -4.99% / +16.09% / +4.90% | no |
 | funding_fade | funding | 537 | 46.7% | 6.6 candele | -0.498% | -0.2% / -5.7% | -0.543% | [-1.86%, +0.72%] | 0.7890 | -0.85% / -0.34% | -0.97% / -1.00% / +0.13% / -0.66% / -0.49% / -0.29% / +0.10% / -0.56% | no |
 | r_ema_cross_20_150 | ricerca | 123 | 30.9% | 22.9 candele | -1.347% | +1.1% / -5.2% | -0.615% | [-4.34%, +2.89%] | 0.6255 | -0.66% / -0.60% | -2.26% / +5.70% / -6.73% / -0.98% / -1.98% / -6.00% / +5.84% / +1.28% | no |
 | rsi2_pullback | ritorno alla media | 676 | 48.8% | 4.7 candele | -1.053% | -2.4% / -14.7% | -1.138% | [-2.11%, -0.12%] | 0.9892 | -0.69% / -1.31% | +0.00% / -1.45% / -0.91% / -1.97% / -1.19% / -0.51% / -2.11% / -1.41% | no |
@@ -94,7 +96,7 @@ Generato il 2026-12-12T19:00:37+00:00 · 62 prove in questa esecuzione, 62 regis
 
 | Prova | Aperta il | Trade | Netto medio | Oltre il mercato | IC 95% | p | Esito |
 |---|---|---|---|---|---|---|---|
-| big_candle_trail:1d | 2026-11-11 | 83 | +0.393% | +0.178% | [-3.96%, +5.64%] | 0.4725 | non confermata |
+| big_candle_trail:1d | 2026-11-11 | 83 | +0.410% | +0.191% | [-3.93%, +5.66%] | 0.4705 | non confermata |
 
 ### Le strategie
 
@@ -126,3 +128,5 @@ Generato il 2026-12-12T19:00:37+00:00 · 62 prove in questa esecuzione, 62 regis
 - **r_ema_cross_30_200** (ricerca): media veloce F sopra/sotto la lenta S (long/short), stop 2 ATR, stop che segue a 3 ATR (f=30, s=200). Proposta dal ricercatore il 2026-11-20: Combina media veloce 30 con lenta 200 per captare inversioni di trend a lungo termine.
 - **r_ema_cross_10_200** (ricerca): media veloce F sopra/sotto la lenta S (long/short), stop 2 ATR, stop che segue a 3 ATR (f=10, s=200). Proposta dal ricercatore il 2026-11-29: Combina media veloce più reattiva con lenta 200, per segnali anticipati su trend consolidati.
 - **r_momentum_90_10** (ricerca): direzione del rendimento delle ultime P candele, tenuta H candele, stop 3 ATR (p=90, hold=10). Proposta dal ricercatore il 2026-12-06: Testa momentum su 90 candele con holding più esteso, sfruttando la forza di trend già confermati.
+- **r_breakout_15_3** (ricerca): rottura del massimo/minimo delle N candele precedenti, stop 2 ATR, stop che segue a T ATR (n=15, trail=3). Proposta dal ricercatore il 2026-12-13: Estende l'orizzonte di breakout a 15 giorni, aumentando la frequenza senza sacrificare la qualità.
+- **r_ema_cross_20_200** (ricerca): media veloce F sopra/sotto la lenta S (long/short), stop 2 ATR, stop che segue a 3 ATR (f=20, s=200). Proposta dal ricercatore il 2026-12-13: Combina media veloce 20 con lenta 200, nuova coppia non testata, potenziale miglioramento trend a lungo termine.
