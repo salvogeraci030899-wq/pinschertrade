@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:57:49+00:00",
+ "generated_at": "2026-12-14T19:02:26+00:00",
  "holdout_start": "2025-11-11",
  "trials_registered": 64,
  "fdr": 0.1,
@@ -12514,48 +12514,48 @@
    "holdout": {
     "n": 83,
     "win_rate": 33.7,
-    "avg_gross_pct": 0.732,
-    "avg_net_pct": 0.41,
+    "avg_gross_pct": 0.753,
+    "avg_net_pct": 0.431,
     "avg_net_ci": [
-     -3.7986,
-     5.7337
+     -3.7894,
+     5.7351
     ],
-    "p_value": 0.43620736304842955,
-    "avg_bars": 9.8,
-    "net_per_year_per_coin_pct": 4.0,
-    "after_tax_per_year_per_coin_pct": 2.7,
+    "p_value": 0.43284424139376365,
+    "avg_bars": 9.9,
+    "net_per_year_per_coin_pct": 4.2,
+    "after_tax_per_year_per_coin_pct": 2.8,
     "by_coin": {
      "ADAUSDT": -0.694,
      "BNBUSDT": 1.395,
-     "BTCUSDT": 2.432,
-     "DOGEUSDT": -4.109,
+     "BTCUSDT": 2.563,
+     "DOGEUSDT": -4.251,
      "ETHUSDT": -0.394,
-     "LINKUSDT": 2.423,
+     "LINKUSDT": 2.495,
      "SOLUSDT": 4.111,
-     "XRPUSDT": -1.132
+     "XRPUSDT": -1.006
     },
-    "excess_avg_pct": 0.191,
+    "excess_avg_pct": 0.207,
     "excess_ci": [
-     -3.9306,
-     5.6588
+     -3.9152,
+     5.6647
     ],
-    "excess_p": 0.470480529616465,
+    "excess_p": 0.4679084954507715,
     "excess_by_coin": {
-     "ADAUSDT": -1.938,
-     "BNBUSDT": 1.033,
-     "BTCUSDT": 2.204,
-     "DOGEUSDT": -3.875,
-     "ETHUSDT": -0.481,
-     "LINKUSDT": 2.152,
+     "ADAUSDT": -1.943,
+     "BNBUSDT": 1.029,
+     "BTCUSDT": 2.316,
+     "DOGEUSDT": -3.989,
+     "ETHUSDT": -0.483,
+     "LINKUSDT": 2.205,
      "SOLUSDT": 3.585,
-     "XRPUSDT": -0.681
+     "XRPUSDT": -0.576
     },
     "portfolio": {
      "n": 41,
      "skipped": 42,
-     "final_equity": 106.36,
+     "final_equity": 106.44,
      "total_return_pct": 6.4,
-     "annual_return_pct": 6.0,
+     "annual_return_pct": 6.1,
      "max_drawdown_pct": -4.9,
      "years": 1.1,
      "curve": [
@@ -12712,16 +12712,16 @@
        105.694
       ],
       [
-       1797177600,
-       106.336
+       1797264000,
+       106.419
       ],
       [
-       1797177600,
-       106.444
+       1797264000,
+       106.582
       ],
       [
-       1797177600,
-       106.362
+       1797264000,
+       106.443
       ]
      ]
     },
