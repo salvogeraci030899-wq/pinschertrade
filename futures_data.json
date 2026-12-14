@@ -1,20 +1,20 @@
 {
- "updated_at": "2026-12-14T04:02:45+00:00",
+ "updated_at": "2026-12-14T05:02:36+00:00",
  "product_type": "USDT-FUTURES",
  "symbols": {
   "BTCUSDT": {
    "symbol": "BTCUSDT",
-   "last": 47360.2,
-   "mark": 47360.6,
-   "index": 47380.382826086956,
-   "premium_pct": -0.0418,
-   "funding_rate_pct": -0.0006,
+   "last": 47331.9,
+   "mark": 47331.9,
+   "index": 47348.92956521739,
+   "premium_pct": -0.036,
+   "funding_rate_pct": 0.0026,
    "funding_interval_h": 8.0,
    "next_funding_ts": 1797235200,
-   "open_interest": 36299.849600000605,
-   "open_interest_usd": 1719182657.0,
-   "long_accounts_pct": 72.11,
-   "long_positions_pct": 50.12,
+   "open_interest": 36335.20840000061,
+   "open_interest_usd": 1719814450.0,
+   "long_accounts_pct": 72.64,
+   "long_positions_pct": 50.01,
    "maker_fee_pct": 0.02,
    "taker_fee_pct": 0.06,
    "max_leverage": 150.0,
@@ -80,22 +80,22 @@
      "mmr_pct": 60.0
     }
    ],
-   "t": 1797220965,
-   "open_interest_change_24h_pct": -0.91
+   "t": 1797224556,
+   "open_interest_change_24h_pct": -0.47
   },
   "ETHUSDT": {
    "symbol": "ETHUSDT",
-   "last": 1472.42,
-   "mark": 1472.48,
-   "index": 1473.0745652173914,
-   "premium_pct": -0.0404,
-   "funding_rate_pct": 0.0074,
+   "last": 1473.81,
+   "mark": 1473.83,
+   "index": 1474.5967391304348,
+   "premium_pct": -0.052,
+   "funding_rate_pct": 0.0093,
    "funding_interval_h": 8.0,
    "next_funding_ts": 1797235200,
-   "open_interest": 830977.6300000007,
-   "open_interest_usd": 1223597941.0,
-   "long_accounts_pct": 76.59,
-   "long_positions_pct": 49.99,
+   "open_interest": 833344.5900000008,
+   "open_interest_usd": 1228208257.0,
+   "long_accounts_pct": 76.54,
+   "long_positions_pct": 50.01,
    "maker_fee_pct": 0.02,
    "taker_fee_pct": 0.06,
    "max_leverage": 150.0,
@@ -176,22 +176,22 @@
      "mmr_pct": 60.0
     }
    ],
-   "t": 1797220965,
-   "open_interest_change_24h_pct": 0.87
+   "t": 1797224556,
+   "open_interest_change_24h_pct": 1.73
   },
   "SOLUSDT": {
    "symbol": "SOLUSDT",
-   "last": 57.708,
-   "mark": 57.708,
-   "index": 57.739782608695656,
-   "premium_pct": -0.055,
-   "funding_rate_pct": -0.0021,
+   "last": 57.856,
+   "mark": 57.865,
+   "index": 57.905,
+   "premium_pct": -0.0691,
+   "funding_rate_pct": -0.0018,
    "funding_interval_h": 8.0,
    "next_funding_ts": 1797235200,
-   "open_interest": 4099238.5000000386,
-   "open_interest_usd": 236558855.0,
-   "long_accounts_pct": 87.32,
-   "long_positions_pct": 49.82,
+   "open_interest": 4117356.600000039,
+   "open_interest_usd": 238250840.0,
+   "long_accounts_pct": 87.09,
+   "long_positions_pct": 49.8,
    "maker_fee_pct": 0.02,
    "taker_fee_pct": 0.06,
    "max_leverage": 100.0,
@@ -247,8 +247,8 @@
      "mmr_pct": 60.0
     }
    ],
-   "t": 1797220965,
-   "open_interest_change_24h_pct": -0.76
+   "t": 1797224556,
+   "open_interest_change_24h_pct": 0.15
   }
  }
 }
