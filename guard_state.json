@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-15T18:32:43+00:00",
+ "checked_at": "2026-12-15T19:32:37+00:00",
  "titles": 13,
  "status": "pausa",
  "history": [
@@ -95,8 +95,8 @@
    "source": "CoinDesk"
   }
  ],
- "pause_until": "2026-12-15T22:32:43+00:00",
- "reason": "Interruzione servizi nodo blockchain, rischio operatività",
- "headline": "Google Cloud shuts down blockchain node services amid institutional push",
- "source": "Cointelegraph"
+ "pause_until": "2026-12-15T23:32:37+00:00",
+ "reason": "Bug di sicurezza attivo, rischio per transazioni e contratti",
+ "headline": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+ "source": "Decrypt"
 }
