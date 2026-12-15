@@ -1,8 +1,15 @@
 {
- "checked_at": "2026-12-15T17:32:32+00:00",
- "titles": 11,
- "status": "normale",
+ "checked_at": "2026-12-15T18:32:43+00:00",
+ "titles": 13,
+ "status": "pausa",
  "history": [
+  {
+   "at": "2026-12-15T18:32:43+00:00",
+   "hours": 4,
+   "reason": "Interruzione servizi nodo blockchain, rischio operatività",
+   "headline": "Google Cloud shuts down blockchain node services amid institutional push",
+   "source": "Cointelegraph"
+  },
   {
    "at": "2026-12-11T11:32:35+00:00",
    "hours": 6,
@@ -87,5 +94,9 @@
    "headline": "North Korea's Binance hack faces U.S. crackdown as DOJ targets $1.2 billion in stolen crypto",
    "source": "CoinDesk"
   }
- ]
+ ],
+ "pause_until": "2026-12-15T22:32:43+00:00",
+ "reason": "Interruzione servizi nodo blockchain, rischio operatività",
+ "headline": "Google Cloud shuts down blockchain node services amid institutional push",
+ "source": "Cointelegraph"
 }
