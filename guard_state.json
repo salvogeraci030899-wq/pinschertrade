@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-15T20:32:38+00:00",
- "titles": 11,
+ "checked_at": "2026-12-15T21:32:44+00:00",
+ "titles": 14,
  "status": "pausa",
  "history": [
   {
@@ -95,8 +95,8 @@
    "source": "CoinDesk"
   }
  ],
- "pause_until": "2026-12-16T00:32:38+00:00",
- "reason": "Chiusura servizi nodo blockchain, possibile interruzione operativa",
+ "pause_until": "2026-12-16T03:32:44+00:00",
+ "reason": "interruzione servizi nodo blockchain, possibile impatto operatività",
  "headline": "Google Cloud shuts down blockchain node services amid institutional push",
  "source": "Cointelegraph"
 }
