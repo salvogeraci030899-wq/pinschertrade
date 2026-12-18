@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-18T08:32:40+00:00",
+ "checked_at": "2026-12-18T09:32:43+00:00",
  "titles": 3,
- "status": "pausa",
+ "status": "normale",
  "history": [
   {
    "at": "2026-12-18T04:32:45+00:00",
@@ -108,9 +108,5 @@
    "headline": "North Korea's Binance hack faces U.S. crackdown as DOJ targets $1.2 billion in stolen crypto",
    "source": "CoinDesk"
   }
- ],
- "pause_until": "2026-12-18T08:32:45+00:00",
- "reason": "Fuga dati Ledger, possibile attacco hacker, aumenta rischio di sicurezza",
- "headline": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
- "source": "Decrypt"
+ ]
 }
