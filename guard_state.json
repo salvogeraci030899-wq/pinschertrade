@@ -1,8 +1,15 @@
 {
- "checked_at": "2026-12-21T14:02:51+00:00",
- "titles": 13,
- "status": "normale",
+ "checked_at": "2026-12-21T15:02:53+00:00",
+ "titles": 14,
+ "status": "pausa",
  "history": [
+  {
+   "at": "2026-12-21T15:02:53+00:00",
+   "hours": 4,
+   "reason": "possibile blocco prelievi su exchange, rischio per nuove posizioni",
+   "headline": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+   "source": "Cointelegraph"
+  },
   {
    "at": "2026-12-18T04:32:45+00:00",
    "hours": 4,
@@ -108,5 +115,9 @@
    "headline": "North Korea's Binance hack faces U.S. crackdown as DOJ targets $1.2 billion in stolen crypto",
    "source": "CoinDesk"
   }
- ]
+ ],
+ "pause_until": "2026-12-21T19:02:53+00:00",
+ "reason": "possibile blocco prelievi su exchange, rischio per nuove posizioni",
+ "headline": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+ "source": "Cointelegraph"
 }
