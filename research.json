@@ -88,6 +88,17 @@
    "why": "Combina media veloce 20 con lenta 200, nuova coppia non testata, potenziale miglioramento trend a lungo termine.",
    "declared_at": "2026-12-13T18:41:45+00:00",
    "week": "2026-W50"
+  },
+  {
+   "name": "r_momentum_45_10",
+   "template": "momentum",
+   "params": {
+    "p": 45,
+    "hold": 10
+   },
+   "why": "Valuta il momentum su 45 giorni, tenuta più ampia per filtrare segnali più robusti.",
+   "declared_at": "2026-12-27T18:41:48+00:00",
+   "week": "2026-W52"
   }
  ]
 }

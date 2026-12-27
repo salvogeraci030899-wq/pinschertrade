@@ -173,6 +173,10 @@
    "description": "media veloce F sopra/sotto la lenta S (long/short), stop 2 ATR, stop che segue a 3 ATR (f=30, s=200). Proposta dal ricercatore il 2026-11-20: Combina media veloce 30 con lenta 200 per captare inversioni di trend a lungo termine.",
    "first_tested": "2026-11-20"
   },
+  "r_momentum_45_10:1d": {
+   "description": "direzione del rendimento delle ultime P candele, tenuta H candele, stop 3 ATR (p=45, hold=10). Proposta dal ricercatore il 2026-12-27: Valuta il momentum su 45 giorni, tenuta pi\u00f9 ampia per filtrare segnali pi\u00f9 robusti.",
+   "first_tested": "2026-12-27"
+  },
   "r_momentum_90_10:1d": {
    "description": "direzione del rendimento delle ultime P candele, tenuta H candele, stop 3 ATR (p=90, hold=10). Proposta dal ricercatore il 2026-12-06: Testa momentum su 90 candele con holding pi\u00f9 esteso, sfruttando la forza di trend gi\u00e0 confermati.",
    "first_tested": "2026-12-06"
