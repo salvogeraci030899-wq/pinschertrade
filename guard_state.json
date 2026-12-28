@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-28T21:17:44+00:00",
- "titles": 9,
- "status": "pausa",
+ "checked_at": "2026-12-28T22:17:42+00:00",
+ "titles": 12,
+ "status": "normale",
  "history": [
   {
    "at": "2026-12-28T15:17:52+00:00",
@@ -122,9 +122,5 @@
    "headline": "North Korea's Binance hack faces U.S. crackdown as DOJ targets $1.2 billion in stolen crypto",
    "source": "CoinDesk"
   }
- ],
- "pause_until": "2026-12-28T21:17:52+00:00",
- "reason": "possibile violazione sicurezza, rischio per custodia utenti",
- "headline": "eCash warns Cashtab breach may have exposed users’ seed phrases",
- "source": "Cointelegraph"
+ ]
 }
