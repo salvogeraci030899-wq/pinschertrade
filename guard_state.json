@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-29T19:32:48+00:00",
+ "checked_at": "2026-12-29T20:32:56+00:00",
  "titles": 9,
- "status": "pausa",
+ "status": "normale",
  "history": [
   {
    "at": "2026-12-29T07:32:53+00:00",
@@ -129,9 +129,5 @@
    "headline": "North Korea's Binance hack faces U.S. crackdown as DOJ targets $1.2 billion in stolen crypto",
    "source": "CoinDesk"
   }
- ],
- "pause_until": "2026-12-29T20:32:44+00:00",
- "reason": "Possibile attacco imminente a grande exchange, aumenta volatilità e rischio",
- "headline": "Coinbase hacker began prepping 19 months before attack: BitOK",
- "source": "Cointelegraph"
+ ]
 }
