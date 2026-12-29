@@ -1,8 +1,15 @@
 {
- "checked_at": "2026-12-29T20:32:56+00:00",
- "titles": 9,
- "status": "normale",
+ "checked_at": "2026-12-29T21:31:28+00:00",
+ "titles": 11,
+ "status": "pausa",
  "history": [
+  {
+   "at": "2026-12-29T21:31:28+00:00",
+   "hours": 6,
+   "reason": "sospetto hack exchange, operazioni sospese, rischio per nuove posizioni",
+   "headline": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+   "source": "Cointelegraph"
+  },
   {
    "at": "2026-12-29T07:32:53+00:00",
    "hours": 12,
@@ -129,5 +136,9 @@
    "headline": "North Korea's Binance hack faces U.S. crackdown as DOJ targets $1.2 billion in stolen crypto",
    "source": "CoinDesk"
   }
- ]
+ ],
+ "pause_until": "2026-12-30T03:31:28+00:00",
+ "reason": "sospetto hack exchange, operazioni sospese, rischio per nuove posizioni",
+ "headline": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+ "source": "Cointelegraph"
 }
