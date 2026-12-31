@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-31T09:32:42+00:00",
- "titles": 3,
- "status": "pausa",
+ "checked_at": "2026-12-31T10:32:44+00:00",
+ "titles": 4,
+ "status": "normale",
  "history": [
   {
    "at": "2026-12-31T05:32:58+00:00",
@@ -143,9 +143,5 @@
    "headline": "North Korea's Binance hack faces U.S. crackdown as DOJ targets $1.2 billion in stolen crypto",
    "source": "CoinDesk"
   }
- ],
- "pause_until": "2026-12-31T09:32:58+00:00",
- "reason": "Possibile vulnerabilità di sicurezza in corso su Bitcoin, rischio di attacco",
- "headline": "Bitcoin dev stands by Waystone compromise despite NSA warning",
- "source": "Cointelegraph"
+ ]
 }
