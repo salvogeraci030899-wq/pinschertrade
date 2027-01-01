@@ -1,8 +1,15 @@
 {
- "checked_at": "2027-01-01T15:32:38+00:00",
- "titles": 5,
- "status": "normale",
+ "checked_at": "2027-01-01T16:32:44+00:00",
+ "titles": 7,
+ "status": "pausa",
  "history": [
+  {
+   "at": "2027-01-01T16:32:44+00:00",
+   "hours": 4,
+   "reason": "sospensione servizi per exploit da $11M, rischio operazioni",
+   "headline": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "source": "Cointelegraph"
+  },
   {
    "at": "2026-12-31T05:32:58+00:00",
    "hours": 4,
@@ -135,13 +142,10 @@
    "reason": "possibile attacco hacker ai miner, rischio di volatilità",
    "headline": "Luxor CEO warns of AI ‘dark forest’ following Bitcoin miner hijack",
    "source": "Cointelegraph"
-  },
-  {
-   "at": "2026-11-13T03:18:01+00:00",
-   "hours": 6,
-   "reason": "Hack su Binance, possibile blocco prelievi, aumenta rischio apertura posizioni",
-   "headline": "North Korea's Binance hack faces U.S. crackdown as DOJ targets $1.2 billion in stolen crypto",
-   "source": "CoinDesk"
   }
- ]
+ ],
+ "pause_until": "2027-01-01T20:32:44+00:00",
+ "reason": "sospensione servizi per exploit da $11M, rischio operazioni",
+ "headline": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+ "source": "Cointelegraph"
 }
