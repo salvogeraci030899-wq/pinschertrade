@@ -1,6 +1,6 @@
 {
- "checked_at": "2027-01-01T16:32:44+00:00",
- "titles": 7,
+ "checked_at": "2027-01-01T17:32:36+00:00",
+ "titles": 8,
  "status": "pausa",
  "history": [
   {
@@ -144,8 +144,8 @@
    "source": "Cointelegraph"
   }
  ],
- "pause_until": "2027-01-01T20:32:44+00:00",
- "reason": "sospensione servizi per exploit da $11M, rischio operazioni",
+ "pause_until": "2027-01-01T21:32:36+00:00",
+ "reason": "sospensione servizi per exploit, rischio di perdita",
  "headline": "Relay halts services as 2027 kicks off with suspected $11M exploit",
  "source": "Cointelegraph"
 }
