@@ -3796,3 +3796,6 @@
 {"t":1798866000,"symbol":"BTCUSDT","mark":46949.1,"index":46976.07717391304,"funding_rate_pct":-0.0107,"open_interest":36344.64510000026,"long_accounts_pct":73.89,"long_positions_pct":49.91}
 {"t":1798866000,"symbol":"ETHUSDT","mark":1531.38,"index":1532.0330434782609,"funding_rate_pct":0.0052,"open_interest":689108.0100000014,"long_accounts_pct":77.96,"long_positions_pct":49.81}
 {"t":1798866000,"symbol":"SOLUSDT","mark":57.663,"index":57.69652173913043,"funding_rate_pct":-0.0084,"open_interest":3969615.7999999984,"long_accounts_pct":87.14,"long_positions_pct":50.1}
+{"t":1798869600,"symbol":"BTCUSDT","mark":46843.9,"index":46864.179130434786,"funding_rate_pct":-0.0099,"open_interest":36410.84110000027,"long_accounts_pct":73.43,"long_positions_pct":49.95}
+{"t":1798869600,"symbol":"ETHUSDT","mark":1525.83,"index":1526.6121739130435,"funding_rate_pct":0.0055,"open_interest":688131.9200000014,"long_accounts_pct":78.26,"long_positions_pct":49.83}
+{"t":1798869600,"symbol":"SOLUSDT","mark":57.37,"index":57.400217391304345,"funding_rate_pct":-0.0071,"open_interest":3967992.399999998,"long_accounts_pct":86.94,"long_positions_pct":50.12}
